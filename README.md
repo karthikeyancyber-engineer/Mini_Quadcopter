@@ -2,7 +2,6 @@
 
 An experimental Wi-Fi-controlled quadcopter flight-controller project built around an ESP32 platform. The project is intended for learning and experimentation with embedded systems, motor control, sensor fusion, and basic flight stabilization.
 
-> **Project status:** Experimental / under development. Update this README as the hardware and software are tested.
 
 ## Features
 
